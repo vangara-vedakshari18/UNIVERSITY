@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Marks</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Add Student Marks</h2>
+
+<h2 class="page-title">Add Student Marks</h2>
+
+<div class="form-container">
+    <form method="POST">
+
+        <label class="form-label">Roll Number:</label>
+        <input type="text" name="roll">
+
+        <label class="form-label">Subject:</label>
+        <input type="text" name="subject">
+
+        <label class="form-label">Marks:</label>
+        <input type="number" name="marks">
+
+        <button type="submit">Save Marks</button>
+
+    </form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="navbar">
+    <a href="/">Home</a>
+    <a href="/add_student">Add Student</a>
+    <a href="/view_students">View Students</a>
+    <a href="/add_course">Add Course</a>
+    <a href="/view_courses">View Courses</a>
+    <a href="/add_marks">Add Marks</a>
+</div>
+
+    <h2 class="welcome-text">Welcome Admin</h2>
+
+   <div class="dashboard-container">
+
+    <!-- LEFT SIDE -->
+    <div class="left-panel">
+        <a href="/add_student"><button>Add Student</button></a>
+        <a href="/view_students"><button>View Students</button></a>
+        <a href="/add_course"><button>Add Course</button></a>
+        <a href="/view_courses"><button>View Courses</button></a>
+        <a href="/add_marks"><button>Add Marks</button></a>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right-panel">
+        <div class="admin-info">
+            <h3>Admin Responsibilities</h3>
+            <ul>
+                <li>Manage student records</li>
+                <li>Manage courses</li>
+                <li>Enter marks</li>
+                <li>View reports</li>
+                <li>Maintain academic data</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<div class="footer">
+    <p>📧 Email: support@university.com</p>
+    <p>📞 Phone: +91 9876543210</p>
+</div>
+
+
+
+</body>
+</html>

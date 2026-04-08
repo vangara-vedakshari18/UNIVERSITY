@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="login-container">
+
+    <!-- LEFT SIDE (INFO) -->
+    <div class="left-panel">
+        <h1>University Management System</h1>
+        <p>
+            Welcome to our university portal. Manage students, courses,
+            marks, and academic data efficiently.
+        </p>
+        <p>
+            Empowering education through technology.
+        </p>
+    </div>
+
+    <!-- RIGHT SIDE (LOGIN FORM) -->
+    <div class="right-panel">
+        <form method="POST" class="login-card">
+            <h2>Login</h2>
+
+            <label>Username:</label><br>
+            <input type="text" name="username"><br><br>
+
+            <label>Password:</label><br>
+            <input type="password" name="password"><br><br>
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+    <div class="left">University System</div>
+    <div class="right">{{ student[1] }}</div>
+</div>
+
+<div class="main">
+
+    
+    <!-- CONTENT -->
+    <div class="content">
+
+        <div class="card">
+            <h2>Student Profile</h2>
+
+            <p><b>Name:</b> {{ student[1] }}</p>
+            <p><b>Roll:</b> {{ student[2] }}</p>
+            <p><b>Dept:</b> {{ student[3] }}</p>
+            <p><b>Year:</b> {{ student[4] }}</p>
+
+            <h3>Marks</h3>
+
+            <table>
+                <tr>
+                    <th>Subject</th>
+                    <th>Marks</th>
+                </tr>
+
+                {% for m in marks %}
+                <tr>
+                    <td>{{ m[0] }}</td>
+                    <td>{{ m[1] }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+
+            <p><b>Total:</b> {{ total }}</p>
+            <p><b>Percentage:</b> {{ percentage }}%</p>
+
+            <a href="/"><button>Logout</button></a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

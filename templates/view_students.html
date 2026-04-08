@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Students</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="navbar">
+    <a href="/">Home</a>
+    <a href="/add_student">Add Student</a>
+    <a href="/view_students">View Students</a>
+    <a href="/add_course">Add Course</a>
+    <a href="/view_courses">View Courses</a>
+    <a href="/add_marks">Add Marks</a>
+</div>
+
+    <h2>Student List</h2>
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Roll</th>
+            <th>Department</th>
+            <th>Year</th>
+            <th>Action</th>
+        </tr>
+
+        {% for student in students %}
+        <tr>
+            <td>{{ student[0] }}</td>
+            <td>{{ student[1] }}</td>
+            <td>{{ student[2] }}</td>
+            <td>{{ student[3] }}</td>
+            <td>{{ student[4] }}</td>
+             <td>
+    <a href="/edit_student/{{ student[0] }}">
+        <button>Edit</button>
+    </a>
+
+    <a href="/delete_student/{{ student[0] }}">
+        <button>Delete</button>
+    </a>
+</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+</body>
+</html>
